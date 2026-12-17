@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caveat:wght@400;700&family=Lobster&family=Monoton&family=Open+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Playfair+Display+SC:ital,wght@0,400;0,700;1,700&family=Playfair+Display:ital,wght@0,400;0,700;1,700&family=Roboto:ital,wght@0,400;0,700;1,400;1,700&family=Source+Sans+Pro:ital,wght@0,400;0,700;1,700&family=Work+Sans:ital,wght@0,400;0,700;1,700&display=swap');
+
+.img {
+    height: 300px;
+    width: 450px;
+    padding: 15px;
+}
+
+.heading {
+    color: #183b56;
+    font-size: 37px;
+    width: 200px;
+}
+
+.paragraph {
+    color: #5a7184;
+    font-size: 18px;
+    width: 265px;
+    text-align: center;
+}
+
+.card1 {
+    width: 450px;
+}
+
+.image {
+    height: 300px;
+    width: 500px;
+    padding: 10px;
+}
+
+.heading {
+    color: #183b56;
+    font-size: 25px;
+}
+
+.card {
+    text-align: center;
+}
+
+.paragraph {
+    color: #5a7184;
+}
+
+.prize {
+    color: #183b56;
+    font-size: 25px;
+}
+
+.paragraph1 {
+    color: #5a7184;
+}
+
+.card2 {
+    margin: 20px;
+    text-align: center;
+    width: 170px;
+}
+
+.card1 {
+    text-align: center;
+}
